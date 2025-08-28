@@ -1,0 +1,199 @@
+{
+  "conditions": [
+    {
+      "name": "Common Cold",
+      "symptoms": ["runny nose", "sneezing", "congestion", "sore throat", "cough", "mild fever", "fatigue"],
+      "riskLevel": "LOW",
+      "description": "Viral respiratory infection affecting the upper respiratory tract",
+      "recommendations": [
+        "Get plenty of rest",
+        "Stay hydrated with water and clear fluids",
+        "Use over-the-counter decongestants if needed",
+        "Gargle with warm salt water for sore throat",
+        "Monitor symptoms and seek medical attention if they worsen"
+      ]
+    },
+    {
+      "name": "Influenza (Flu)",
+      "symptoms": ["high fever", "body aches", "fatigue", "headache", "cough", "sore throat", "chills", "weakness"],
+      "riskLevel": "MEDIUM",
+      "description": "Viral infection affecting the respiratory system with more severe symptoms than a cold",
+      "recommendations": [
+        "Rest and stay hydrated",
+        "Take acetaminophen or ibuprofen for fever and pain",
+        "Consider antiviral medications if diagnosed early",
+        "Seek medical attention if symptoms are severe",
+        "Stay home to avoid spreading the virus"
+      ]
+    },
+    {
+      "name": "COVID-19",
+      "symptoms": ["fever", "cough", "shortness of breath", "fatigue", "loss of taste or smell", "body aches", "sore throat", "headache"],
+      "riskLevel": "HIGH",
+      "description": "Viral respiratory illness caused by SARS-CoV-2",
+      "recommendations": [
+        "Isolate immediately and get tested",
+        "Monitor oxygen levels if you have a pulse oximeter",
+        "Seek emergency care if experiencing difficulty breathing",
+        "Follow local health department guidelines",
+        "Contact healthcare provider for guidance"
+      ]
+    },
+    {
+      "name": "Migraine",
+      "symptoms": ["severe headache", "nausea", "vomiting", "sensitivity to light", "sensitivity to sound", "aura", "dizziness"],
+      "riskLevel": "MEDIUM",
+      "description": "Neurological condition characterized by recurrent, severe headaches",
+      "recommendations": [
+        "Rest in a quiet, dark room",
+        "Stay hydrated",
+        "Consider over-the-counter pain relievers",
+        "Avoid triggers like bright lights and loud noises",
+        "Consult a doctor for prescription medications if frequent"
+      ]
+    },
+    {
+      "name": "Gastroenteritis",
+      "symptoms": ["nausea", "vomiting", "diarrhea", "abdominal cramps", "fever", "dehydration", "loss of appetite"],
+      "riskLevel": "MEDIUM",
+      "description": "Inflammation of the stomach and intestines, often caused by viral or bacterial infection",
+      "recommendations": [
+        "Stay hydrated with clear fluids and electrolyte solutions",
+        "Eat bland foods like rice, toast, and bananas",
+        "Avoid dairy, caffeine, and fatty foods",
+        "Rest and avoid strenuous activity",
+        "Seek medical attention if symptoms persist or worsen"
+      ]
+    },
+    {
+      "name": "Urinary Tract Infection (UTI)",
+      "symptoms": ["frequent urination", "burning sensation when urinating", "cloudy urine", "strong smelling urine", "pelvic pain", "fever"],
+      "riskLevel": "MEDIUM",
+      "description": "Bacterial infection affecting the urinary system",
+      "recommendations": [
+        "Drink plenty of water to flush bacteria",
+        "Avoid caffeine and alcohol",
+        "Take over-the-counter pain relievers if needed",
+        "Seek medical attention for antibiotic treatment",
+        "Practice good hygiene to prevent recurrence"
+      ]
+    },
+    {
+      "name": "Anxiety Attack",
+      "symptoms": ["rapid heartbeat", "shortness of breath", "sweating", "trembling", "feeling of panic", "chest pain", "dizziness"],
+      "riskLevel": "MEDIUM",
+      "description": "Sudden episode of intense fear or anxiety with physical symptoms",
+      "recommendations": [
+        "Practice deep breathing exercises",
+        "Find a quiet, safe space to sit",
+        "Focus on grounding techniques",
+        "Consider talking to a mental health professional",
+        "Avoid caffeine and stimulants"
+      ]
+    },
+    {
+      "name": "Heart Attack",
+      "symptoms": ["chest pain", "shortness of breath", "pain radiating to arm", "nausea", "cold sweat", "lightheadedness", "fatigue"],
+      "riskLevel": "EMERGENCY",
+      "description": "Medical emergency caused by blocked blood flow to the heart",
+      "recommendations": [
+        "Call emergency services immediately (911)",
+        "Chew aspirin if available and not allergic",
+        "Stay calm and rest",
+        "Do not drive yourself to the hospital",
+        "This is a medical emergency requiring immediate attention"
+      ]
+    },
+    {
+      "name": "Stroke",
+      "symptoms": ["sudden numbness", "confusion", "trouble speaking", "vision problems", "severe headache", "dizziness", "loss of balance"],
+      "riskLevel": "EMERGENCY",
+      "description": "Medical emergency caused by interrupted blood supply to the brain",
+      "recommendations": [
+        "Call emergency services immediately (911)",
+        "Note the time symptoms started",
+        "Do not drive yourself to the hospital",
+        "Stay calm and rest",
+        "This is a medical emergency requiring immediate attention"
+      ]
+    },
+    {
+      "name": "Appendicitis",
+      "symptoms": ["severe abdominal pain", "nausea", "vomiting", "loss of appetite", "fever", "abdominal swelling", "pain that worsens with movement"],
+      "riskLevel": "HIGH",
+      "description": "Inflammation of the appendix requiring surgical intervention",
+      "recommendations": [
+        "Seek immediate medical attention",
+        "Do not eat or drink anything",
+        "Avoid taking pain medications that might mask symptoms",
+        "Go to the emergency room",
+        "This condition requires prompt surgical treatment"
+      ]
+    },
+    {
+      "name": "Pneumonia",
+      "symptoms": ["cough with phlegm", "fever", "difficulty breathing", "chest pain", "fatigue", "sweating", "chills", "loss of appetite"],
+      "riskLevel": "HIGH",
+      "description": "Infection that inflames the air sacs in one or both lungs",
+      "recommendations": [
+        "Seek medical attention promptly",
+        "Rest and stay hydrated",
+        "Take prescribed antibiotics if bacterial",
+        "Monitor breathing and oxygen levels",
+        "Avoid smoking and secondhand smoke"
+      ]
+    },
+    {
+      "name": "Diabetes (High Blood Sugar)",
+      "symptoms": ["excessive thirst", "frequent urination", "fatigue", "blurred vision", "slow healing wounds", "weight loss", "nausea"],
+      "riskLevel": "HIGH",
+      "description": "Condition where blood glucose levels are elevated",
+      "recommendations": [
+        "Check blood sugar levels if you have a meter",
+        "Seek medical attention for proper diagnosis",
+        "Follow a balanced diet",
+        "Exercise regularly",
+        "Monitor symptoms and seek emergency care if severe"
+      ]
+    },
+    {
+      "name": "Hypertension (High Blood Pressure)",
+      "symptoms": ["headache", "shortness of breath", "nosebleeds", "chest pain", "dizziness", "vision problems", "irregular heartbeat"],
+      "riskLevel": "MEDIUM",
+      "description": "Condition where blood pressure is consistently elevated",
+      "recommendations": [
+        "Monitor blood pressure regularly",
+        "Reduce salt intake",
+        "Exercise regularly",
+        "Maintain a healthy weight",
+        "Consult a doctor for proper management"
+      ]
+    },
+    {
+      "name": "Seasonal Allergies",
+      "symptoms": ["sneezing", "runny nose", "itchy eyes", "congestion", "post-nasal drip", "fatigue", "cough"],
+      "riskLevel": "LOW",
+      "description": "Allergic reaction to environmental allergens like pollen",
+      "recommendations": [
+        "Use over-the-counter antihistamines",
+        "Avoid allergens when possible",
+        "Use air purifiers indoors",
+        "Keep windows closed during high pollen times",
+        "Consider seeing an allergist for long-term management"
+      ]
+    },
+    {
+      "name": "Dehydration",
+      "symptoms": ["thirst", "dark urine", "fatigue", "dizziness", "dry mouth", "headache", "muscle cramps"],
+      "riskLevel": "MEDIUM",
+      "description": "Condition where the body loses more fluids than it takes in",
+      "recommendations": [
+        "Drink water and electrolyte solutions",
+        "Rest in a cool environment",
+        "Avoid caffeine and alcohol",
+        "Eat foods with high water content",
+        "Seek medical attention if symptoms are severe"
+      ]
+    }
+  ]
+} 

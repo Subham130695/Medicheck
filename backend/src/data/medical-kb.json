@@ -1,0 +1,242 @@
+{
+  "conditions": [
+    {
+      "name": "Flu",
+      "symptoms": ["fever", "cough", "sore throat"],
+      "probability": 0.7,
+      "severity": 0.6,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "COVID-19",
+      "symptoms": ["fever", "cough", "shortness of breath", "loss of taste"],
+      "probability": 0.5,
+      "severity": 0.7,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "UTI",
+      "symptoms": ["burning urination", "frequent urination", "pelvic pain"],
+      "probability": 0.3,
+      "severity": 0.4,
+      "demographics": { "age": ">18", "gender": "female" }
+    },
+    {
+      "name": "Pneumonia",
+      "symptoms": ["fever", "cough", "chest pain", "shortness of breath"],
+      "probability": 0.4,
+      "severity": 0.8,
+      "demographics": { "age": ">60", "gender": "all" }
+    },
+    {
+      "name": "Migraine",
+      "symptoms": ["headache", "nausea", "sensitivity to light", "aura"],
+      "probability": 0.2,
+      "severity": 0.5,
+      "demographics": { "age": "15-50", "gender": "all" }
+    },
+    {
+      "name": "COPD",
+      "symptoms": ["chronic cough", "shortness of breath", "wheezing"],
+      "probability": 0.3,
+      "severity": 0.7,
+      "demographics": { "age": ">40", "gender": "all" }
+    },
+    {
+      "name": "Heart Attack",
+      "symptoms": ["chest pain", "shortness of breath", "nausea", "sweating"],
+      "probability": 0.1,
+      "severity": 1.0,
+      "demographics": { "age": ">40", "gender": "all" }
+    },
+    {
+      "name": "Eczema",
+      "symptoms": ["rash", "itching", "dry skin"],
+      "probability": 0.2,
+      "severity": 0.3,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Gastritis",
+      "symptoms": ["stomach pain", "nausea", "vomiting", "bloating"],
+      "probability": 0.25,
+      "severity": 0.4,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Appendicitis",
+      "symptoms": ["abdominal pain", "nausea", "vomiting", "loss of appetite"],
+      "probability": 0.15,
+      "severity": 0.9,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Asthma",
+      "symptoms": ["wheezing", "shortness of breath", "chest tightness", "cough"],
+      "probability": 0.2,
+      "severity": 0.5,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Diabetes",
+      "symptoms": ["fatigue", "weight loss", "increased thirst", "frequent urination"],
+      "probability": 0.18,
+      "severity": 0.6,
+      "demographics": { "age": ">30", "gender": "all" }
+    },
+    {
+      "name": "Hypertension",
+      "symptoms": ["headache", "dizziness", "blurred vision", "chest pain"],
+      "probability": 0.22,
+      "severity": 0.4,
+      "demographics": { "age": ">40", "gender": "all" }
+    },
+    {
+      "name": "Allergic Rhinitis",
+      "symptoms": ["sneezing", "runny nose", "itchy eyes", "nasal congestion"],
+      "probability": 0.2,
+      "severity": 0.2,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Chickenpox",
+      "symptoms": ["fever", "rash", "itching", "fatigue"],
+      "probability": 0.12,
+      "severity": 0.5,
+      "demographics": { "age": "<15", "gender": "all" }
+    },
+    {
+      "name": "Tuberculosis",
+      "symptoms": ["cough", "weight loss", "night sweats", "fever", "fatigue"],
+      "probability": 0.08,
+      "severity": 0.7,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Dengue",
+      "symptoms": ["fever", "rash", "joint pain", "muscle pain", "headache"],
+      "probability": 0.09,
+      "severity": 0.6,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Malaria",
+      "symptoms": ["fever", "chills", "sweating", "headache", "nausea"],
+      "probability": 0.07,
+      "severity": 0.7,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Typhoid",
+      "symptoms": ["fever", "abdominal pain", "headache", "constipation", "rash"],
+      "probability": 0.06,
+      "severity": 0.5,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Bronchitis",
+      "symptoms": ["cough", "mucus", "fatigue", "shortness of breath", "chest discomfort"],
+      "probability": 0.11,
+      "severity": 0.4,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Sinusitis",
+      "symptoms": ["headache", "facial pain", "runny nose", "nasal congestion", "fever"],
+      "probability": 0.13,
+      "severity": 0.3,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Measles",
+      "symptoms": ["fever", "rash", "cough", "runny nose", "red eyes"],
+      "probability": 0.05,
+      "severity": 0.6,
+      "demographics": { "age": "<15", "gender": "all" }
+    },
+    {
+      "name": "Otitis Media",
+      "symptoms": ["ear pain", "fever", "hearing loss", "irritability"],
+      "probability": 0.04,
+      "severity": 0.3,
+      "demographics": { "age": "<10", "gender": "all" }
+    },
+    {
+      "name": "Gastroenteritis",
+      "symptoms": ["diarrhea", "vomiting", "abdominal pain", "fever"],
+      "probability": 0.15,
+      "severity": 0.4,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Epilepsy",
+      "symptoms": ["seizures", "loss of consciousness", "confusion", "muscle spasms"],
+      "probability": 0.04,
+      "severity": 0.7,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Stroke",
+      "symptoms": ["sudden numbness", "confusion", "trouble speaking", "vision problems", "headache"],
+      "probability": 0.06,
+      "severity": 1.0,
+      "demographics": { "age": ">50", "gender": "all" }
+    },
+    {
+      "name": "Gallstones",
+      "symptoms": ["abdominal pain", "nausea", "vomiting", "jaundice"],
+      "probability": 0.05,
+      "severity": 0.6,
+      "demographics": { "age": ">30", "gender": "all" }
+    },
+    {
+      "name": "Peptic Ulcer",
+      "symptoms": ["abdominal pain", "nausea", "vomiting", "bloating", "heartburn"],
+      "probability": 0.07,
+      "severity": 0.5,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Rheumatoid Arthritis",
+      "symptoms": ["joint pain", "joint swelling", "fatigue", "morning stiffness"],
+      "probability": 0.08,
+      "severity": 0.5,
+      "demographics": { "age": ">20", "gender": "all" }
+    },
+    {
+      "name": "Lupus",
+      "symptoms": ["joint pain", "rash", "fatigue", "fever", "mouth ulcers"],
+      "probability": 0.03,
+      "severity": 0.6,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Psoriasis",
+      "symptoms": ["rash", "itching", "scaly skin", "joint pain"],
+      "probability": 0.04,
+      "severity": 0.3,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Anemia",
+      "symptoms": ["fatigue", "pale skin", "shortness of breath", "dizziness"],
+      "probability": 0.09,
+      "severity": 0.4,
+      "demographics": { "age": "all", "gender": "all" }
+    },
+    {
+      "name": "Hypothyroidism",
+      "symptoms": ["fatigue", "weight gain", "cold intolerance", "dry skin", "constipation"],
+      "probability": 0.07,
+      "severity": 0.3,
+      "demographics": { "age": ">30", "gender": "all" }
+    },
+    {
+      "name": "Hyperthyroidism",
+      "symptoms": ["weight loss", "palpitations", "anxiety", "sweating", "heat intolerance"],
+      "probability": 0.05,
+      "severity": 0.4,
+      "demographics": { "age": ">20", "gender": "all" }
+    }
+  ]
+} 

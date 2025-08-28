@@ -1,0 +1,46 @@
+{
+  "emergency": [
+    "chest pain",
+    "difficulty breathing",
+    "shortness of breath",
+    "loss of consciousness",
+    "severe abdominal pain",
+    "sudden numbness",
+    "confusion",
+    "trouble speaking",
+    "vision problems",
+    "pain radiating to arm",
+    "severe bleeding",
+    "head injury",
+    "seizure"
+  ],
+  "high": [
+    "moderate chest pain",
+    "persistent fever",
+    "severe headache",
+    "abdominal pain",
+    "dizziness",
+    "nausea and vomiting",
+    "severe pain",
+    "swelling",
+    "infection"
+  ],
+  "medium": [
+    "mild pain",
+    "fatigue",
+    "mild headache",
+    "cough",
+    "sore throat",
+    "mild fever",
+    "joint pain",
+    "muscle pain",
+    "rash"
+  ],
+  "low": [
+    "mild discomfort",
+    "tiredness",
+    "mild symptoms",
+    "minor aches",
+    "mild itching"
+  ]
+}

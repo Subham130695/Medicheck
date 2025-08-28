@@ -1,0 +1,107 @@
+{
+  "Common Cold": [
+    "Get plenty of rest",
+    "Stay hydrated with water and clear fluids",
+    "Use over-the-counter decongestants if needed",
+    "Gargle with warm salt water for sore throat",
+    "Monitor symptoms and seek medical attention if they worsen"
+  ],
+  "Influenza (Flu)": [
+    "Rest and stay hydrated",
+    "Take acetaminophen or ibuprofen for fever and pain",
+    "Consider antiviral medications if diagnosed early",
+    "Seek medical attention if symptoms are severe",
+    "Stay home to avoid spreading the virus"
+  ],
+  "COVID-19": [
+    "Isolate immediately and get tested",
+    "Monitor oxygen levels if you have a pulse oximeter",
+    "Seek emergency care if experiencing difficulty breathing",
+    "Follow local health department guidelines",
+    "Contact healthcare provider for guidance"
+  ],
+  "Migraine": [
+    "Rest in a quiet, dark room",
+    "Stay hydrated",
+    "Consider over-the-counter pain relievers",
+    "Avoid triggers like bright lights and loud noises",
+    "Consult a doctor for prescription medications if frequent"
+  ],
+  "Gastroenteritis": [
+    "Stay hydrated with clear fluids and electrolyte solutions",
+    "Eat bland foods like rice, toast, and bananas",
+    "Avoid dairy, caffeine, and fatty foods",
+    "Rest and avoid strenuous activity",
+    "Seek medical attention if symptoms persist or worsen"
+  ],
+  "Urinary Tract Infection (UTI)": [
+    "Drink plenty of water to flush bacteria",
+    "Avoid caffeine and alcohol",
+    "Take over-the-counter pain relievers if needed",
+    "Seek medical attention for antibiotic treatment",
+    "Practice good hygiene to prevent recurrence"
+  ],
+  "Anxiety Attack": [
+    "Practice deep breathing exercises",
+    "Find a quiet, safe space to sit",
+    "Focus on grounding techniques",
+    "Consider talking to a mental health professional",
+    "Avoid caffeine and stimulants"
+  ],
+  "Heart Attack": [
+    "Call emergency services immediately (911)",
+    "Chew aspirin if available and not allergic",
+    "Stay calm and rest",
+    "Do not drive yourself to the hospital",
+    "This is a medical emergency requiring immediate attention"
+  ],
+  "Stroke": [
+    "Call emergency services immediately (911)",
+    "Note the time symptoms started",
+    "Do not drive yourself to the hospital",
+    "Stay calm and rest",
+    "This is a medical emergency requiring immediate attention"
+  ],
+  "Appendicitis": [
+    "Seek immediate medical attention",
+    "Do not eat or drink anything",
+    "Avoid taking pain medications that might mask symptoms",
+    "Go to the emergency room",
+    "This condition requires prompt surgical treatment"
+  ],
+  "Pneumonia": [
+    "Seek medical attention promptly",
+    "Rest and stay hydrated",
+    "Take prescribed antibiotics if bacterial",
+    "Monitor breathing and oxygen levels",
+    "Avoid smoking and secondhand smoke"
+  ],
+  "Diabetes (High Blood Sugar)": [
+    "Check blood sugar levels if you have a meter",
+    "Seek medical attention for proper diagnosis",
+    "Follow a balanced diet",
+    "Exercise regularly",
+    "Monitor symptoms and seek emergency care if severe"
+  ],
+  "Hypertension (High Blood Pressure)": [
+    "Monitor blood pressure regularly",
+    "Reduce salt intake",
+    "Exercise regularly",
+    "Maintain a healthy weight",
+    "Consult a doctor for proper management"
+  ],
+  "Seasonal Allergies": [
+    "Use over-the-counter antihistamines",
+    "Avoid allergens when possible",
+    "Use air purifiers indoors",
+    "Keep windows closed during high pollen times",
+    "Consider seeing an allergist for long-term management"
+  ],
+  "Dehydration": [
+    "Drink water and electrolyte solutions",
+    "Rest in a cool environment",
+    "Avoid caffeine and alcohol",
+    "Eat foods with high water content",
+    "Seek medical attention if symptoms are severe"
+  ]
+} 
